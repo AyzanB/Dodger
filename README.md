@@ -11,7 +11,6 @@ https://github.com/user-attachments/assets/495a9195-fdca-4734-aae5-cfb513f7f9b8
 - Smooth player movement using keyboard controls.
 - Score system based on successfully dodged obstacles.
 - Each successfully dodged obstacle awards **1 point**.
-- Restart functionality to play again and beat your high score.
 
 ## Controls
 - **A** – Move Left
